@@ -1,0 +1,38 @@
+{
+  "project": {
+    "name": "",
+    "format": "Remotion/HyperFrames video prompt",
+    "goal": "",
+    "duration_seconds": 15,
+    "fps": 30,
+    "aspect_ratio": "16:9",
+    "resolution": { "width": 1920, "height": 1080 }
+  },
+  "brand_style": {
+    "must_match_brand": true,
+    "visual_direction": "",
+    "colors": {},
+    "typography": {},
+    "ui_elements": [],
+    "do_not_use": []
+  },
+  "script": {
+    "voiceover": [],
+    "on_screen_text": []
+  },
+  "audio": {
+    "voiceover_style": "",
+    "music": "",
+    "sound_effects": []
+  },
+  "motion_language": {
+    "style": "",
+    "transitions": [],
+    "easing": "",
+    "timing_rules": []
+  },
+  "scenes": [],
+  "component_library": [],
+  "implementation_notes": {},
+  "final_output_requirements": {}
+}
